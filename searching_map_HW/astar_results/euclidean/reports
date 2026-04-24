@@ -1,0 +1,41 @@
+py -3.9 astar.py maps/trivial.gif euclidean
+Path found! Length: 147
+Heuristic: euclidean 
+Final path cost: 146
+Nodes expanded: 202
+Nodes in frontier: 0
+
+py -3.9 astar.py maps/medium.gif euclidean
+Path found! Length: 3227
+Heuristic: euclidean
+Final path cost: 3226
+Nodes expanded: 19993
+Nodes in frontier: 1
+
+py -3.9 astar.py maps/super_hard.gif euclidean
+Path found! Length: 7361
+Heuristic: euclidean
+Final path cost: 7360
+Nodes expanded: 196359
+Nodes in frontier: 48
+
+py -3.9 astar.py maps/very_hard.gif euclidean
+Path found! Length: 18063
+Heuristic: euclidean
+Final path cost: 18062
+Nodes expanded: 410502
+Nodes in frontier: 20
+
+py -3.9 astar.py maps/my_maze.gif euclidean
+Path found! Length: 706
+Heuristic: euclidean
+Final path cost: 705
+Nodes expanded: 68971
+Nodes in frontier: 626
+
+py -3.9 astar.py maps/my_maze2.gif euclidean
+Path found! Length: 950
+Heuristic: euclidean
+Final path cost: 949
+Nodes expanded: 102176
+Nodes in frontier: 678

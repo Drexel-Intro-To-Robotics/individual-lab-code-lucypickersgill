@@ -1,0 +1,31 @@
+py -3.9 dijkstra.py maps/trivial.gif
+Path found! Length: 147
+Final path cost: 146
+Nodes expanded: 202
+Nodes in frontier: 0
+
+py -3.9 dijkstra.py maps/medium.gif
+Path found! Length: 3227
+Final path cost: 3226
+Nodes expanded: 19998
+Nodes in frontier: 1
+
+py -3.9 dijkstra.py maps/super_hard.gif
+Path found! Length: 7361
+Final path cost: 7360
+Nodes expanded: 219304
+Nodes in frontier: 38
+
+py -3.9 dijkstra.py maps/very_hard.gif
+Path found! Length: 18063
+Final path cost: 18062
+Nodes expanded: 425508
+Nodes in frontier: 57
+
+py -3.9 dijkstra.py maps/my_maze.gif
+Path found! Length: 706
+Final path cost: 705
+Nodes expanded: 132589
+Nodes in frontier: 417
+
+py -3.9 dijkstra.py maps/my_maze2.gif

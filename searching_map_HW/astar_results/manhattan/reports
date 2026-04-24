@@ -1,0 +1,41 @@
+py -3.9 astar.py maps/trivial.gif manhattan
+Path found! Length: 147
+Heuristic: manhattan
+Final path cost: 146
+Nodes expanded: 202
+Nodes in frontier: 0
+
+py -3.9 astar.py maps/medium.gif manhattan
+Path found! Length: 3227
+Heuristic: manhattan
+Final path cost: 3226
+Nodes expanded: 19992
+Nodes in frontier: 1
+
+py -3.9 astar.py maps/super_hard.gif manhattan
+Path found! Length: 7361
+Heuristic: manhattan
+Final path cost: 7360
+Nodes expanded: 191383
+Nodes in frontier: 63
+
+py -3.9 astar.py maps/very_hard.gif manhattan
+Path found! Length: 18063
+Heuristic: manhattan
+Final path cost: 18062
+Nodes expanded: 409130
+Nodes in frontier: 21
+
+py -3.9 astar.py maps/my_maze.gif manhattan
+Path found! Length: 706
+Heuristic: manhattan
+Final path cost: 705
+Nodes expanded: 58674
+Nodes in frontier: 1258
+
+py -3.9 astar.py maps/my_maze2.gif manhattan
+Path found! Length: 950
+Heuristic: manhattan
+Final path cost: 949
+Nodes expanded: 90436
+Nodes in frontier: 748
